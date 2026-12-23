@@ -1,7 +1,9 @@
 # Nand2Tetris — From NAND Gates to a Computer
 
-I completed all 12 Nand2Tetris projects as part of my
-transition from physics to computer science and AI.
+In my physics research at UC Santa Barbara, I used simulations to study
+particle collisions. I wanted to understand how a computer executes the
+code behind a simulation, so I completed all 12 Nand2Tetris projects,
+from building logic gates to writing a compiler and an operating system.
 
 ## 🎮 Project Showcase — NimSum
 
@@ -36,7 +38,7 @@ other side of that same interface, figuring out how to find a free block
 of memory for the array. I could change how the allocator searched for
 space without changing a single rule of Nim.
 
-### From Physics to Computer Science
+### How Physics Shaped My Approach to Computer Systems
 
 One habit I brought from physics is asking which details I can safely
 ignore. I can use pressure and temperature to describe a gas without
@@ -91,7 +93,9 @@ mistakes or suggest a different approach.
 
 ## What's Next
 
-I want to take the same curiosity into machine learning. When I call
+I'm interested in how machine learning can help us study physical
+systems. One question I want to explore is how a neural network learns
+from simulation data. I'll start with the mechanics of training. When I call
 `loss.backward()` in PyTorch, what happens underneath? My next step is
 to derive the gradients for a small neural network by hand, implement
 backpropagation in NumPy, and compare the results with PyTorch's autograd.
